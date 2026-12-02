@@ -3,10 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <title>DSCM</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2b4ea3">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=mariner">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png?v=mariner">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=mariner">
 <style>
   html, body { margin: 0; padding: 0; border: 0; height: 100%; width: 100%; overflow: hidden; }
   iframe { display: block; width: 100vw; height: 100vh; border: 0; margin: 0; padding: 0; }
 </style>
+<script>if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }</script>
 </head>
 <body>
 <iframe src="https://rapidbizservices.github.io/RBS_Dessimate_Forms_Portal/" allowfullscreen></iframe>
